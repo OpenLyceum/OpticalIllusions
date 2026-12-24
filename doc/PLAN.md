@@ -7,7 +7,7 @@ Imagine two lines. You adjust the lower one until it looks as long as the upper 
 
 That sequence is the design brief. A learner should be able to make a prediction, test it on the *same* image and change one thing to investigate why the result might differ. A learner who sees equal lines from the beginning has a valid observation too.
 
-**Implementation status.** All 40 experiments are available through four galleries. See [implementation notes](doc/implementation-notes.md) for current behavior. The [experiment specifications](EXPERIMENTS.md) and delivery plan describe the broader design. Randomized matching trials, recorded observations and classroom validation remain future work.
+**Implementation status.** All 40 experiments are available through four galleries. See [implementation notes](implementation-notes.md) for current behavior. The [experiment specifications](EXPERIMENTS.md) and delivery plan describe the broader design. Randomized matching trials, recorded observations and classroom validation remain future work.
 
 | Screen | Central question | Experiments |
 |---|---|---|

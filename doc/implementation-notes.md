@@ -12,7 +12,7 @@ Four LabScreen instances share the code in `src/lab/` and own independent models
 
 ## Key design decisions
 
-Each screen owns ten Activity instances. The catalog in `src/lab/model/LabModel.ts` uses the numbers in [the experiment specifications](../EXPERIMENTS.md). Each screen opens with its original pilot. Those four stimuli use Scenery primitives, which also supply the home-screen icons. The remaining 36 scenes use CanvasNode with a fixed 660 × 420 drawing area. The gallery uses the same drawing functions with their initial values. The thumbnails never play.
+Each screen owns ten Activity instances. The catalog in `src/lab/model/LabModel.ts` uses the numbers in [the experiment specifications](EXPERIMENTS.md). Each screen opens with its original pilot. Those four stimuli use Scenery primitives, which also supply the home-screen icons. The remaining 36 scenes use CanvasNode with a fixed 660 × 420 drawing area. The gallery uses the same drawing functions with their initial values. The thumbnails never play.
 
 Only the selected activity advances. Switching screens, opening the gallery or hiding the tab stops playback. A stopped adaptation trial presents the test image. Test only skips the exposure. All state stays in memory. Each slider has keyboard input and each activity has a localized question, result and explanation.
 
