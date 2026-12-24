@@ -1,0 +1,381 @@
+{
+  "title": "Optical Illusions",
+  "screens": {
+    "geometry": "Geometry",
+    "light": "Light and Color",
+    "motion": "Motion and Adaptation",
+    "depth": "Depth and Interpretation"
+  },
+  "experiments": {
+    "geometry": {
+      "title": "Müller-Lyer",
+      "question": "Can you make the lower line look as long as the upper line?",
+      "setting": "Lower length",
+      "action": "Reverse fins",
+      "result": "Upper {{a}}  ·  Lower {{b}}",
+      "explanation": "The fins can shift where the line seems to end. The guides align the left ends so you can compare the right ends."
+    },
+    "light": {
+      "title": "Brightness contrast",
+      "question": "Which square looks lighter?",
+      "setting": "Surround contrast",
+      "action": "Swap backgrounds",
+      "result": "Both squares have gray code 128.",
+      "explanation": "The surrounding field affects apparent brightness. The bridge and both squares share one shade of gray."
+    },
+    "motion": {
+      "title": "Wagon wheel",
+      "question": "Can you make the wheel appear to turn backward?",
+      "setting": "Degrees per frame",
+      "action": "Step",
+      "result": "Actual {{a}}°  ·  Apparent {{b}}°",
+      "explanation": "Each spoke is 45° from its neighbor. Below 45° per frame the closest spoke seems to move backward. Follow the orange spoke."
+    },
+    "depth": {
+      "title": "Necker cube",
+      "question": "Which face seems closer to you?",
+      "setting": "Corner offset",
+      "action": "Switch front face",
+      "result": "The eight corners stay in place.",
+      "explanation": "The same lines support two depth readings. Hiding edges behind the colored face makes one interpretation easier to see."
+    },
+    "item2": {
+      "title": "Ponzo",
+      "question": "Which bar looks longer?",
+      "setting": "Convergence",
+      "action": "Invert track",
+      "result": "Both bars span 152 units.",
+      "explanation": "Converging rails suggest distance. Hide the rails to compare the ends."
+    },
+    "item3": {
+      "title": "Ebbinghaus",
+      "question": "Which orange disk looks bigger?",
+      "setting": "Gap",
+      "action": "Swap neighbors",
+      "result": "Both diameters are 72.",
+      "explanation": "Nearby disks provide different size references. Compare the disks without neighbors."
+    },
+    "item4": {
+      "title": "Vertical and horizontal",
+      "question": "Match the height to the base.",
+      "setting": "Height",
+      "action": "Move junction",
+      "result": "Base 200 · Height {{a}}",
+      "explanation": "The orange copy of the upright lies below the base. Compare the T with the L."
+    },
+    "item5": {
+      "title": "Jastrow",
+      "question": "Which curved strip would cover the other?",
+      "setting": "Stagger",
+      "action": "Reverse offset",
+      "result": "The strips coincide.",
+      "explanation": "The long outer edge sits beside a shorter inner edge. Overlay the two strips without scaling."
+    },
+    "item6": {
+      "title": "Café Wall",
+      "question": "Do the mortar lines slope?",
+      "setting": "Row offset",
+      "action": "Change mortar",
+      "result": "The red lines are horizontal.",
+      "explanation": "Offset tile edges can make the mortar look tilted. Align the rows and compare."
+    },
+    "item7": {
+      "title": "Zöllner",
+      "question": "Would the long lines meet?",
+      "setting": "Crossing angle",
+      "action": "Reverse strokes",
+      "result": "The separation is constant.",
+      "explanation": "Short oblique marks can change the apparent directions of parallel lines."
+    },
+    "item8": {
+      "title": "Poggendorff",
+      "question": "Align the diagonal across the screen.",
+      "setting": "Exit height",
+      "action": "Reflect slope",
+      "result": "Vertical error {{a}}",
+      "explanation": "The panel hides the path between the segments. The thin line continues the left segment."
+    },
+    "item9": {
+      "title": "Hering",
+      "question": "Do the red lines bend?",
+      "setting": "Separation",
+      "action": "Rotate lines",
+      "result": "Both lines are straight.",
+      "explanation": "The crossings change angle along each line. Remove the rays to inspect the pair."
+    },
+    "item10": {
+      "title": "Leaning towers",
+      "question": "Do the towers lean apart?",
+      "setting": "Spacing",
+      "action": "Reflect both",
+      "result": "The two views coincide.",
+      "explanation": "The identical crops suggest a shared perspective. Superimpose their axes to check."
+    },
+    "item11": {
+      "title": "Checker shadow",
+      "question": "Which tile is lighter, A or B?",
+      "setting": "Light tiles",
+      "action": "Isolate samples",
+      "result": "A and B have the same gray code, 110.",
+      "explanation": "B is a light tile in shade. A is a dark tile in light. The bridge connects their matching centers."
+    },
+    "item13": {
+      "title": "Hermann grid",
+      "question": "What happens when you look directly at a crossing?",
+      "setting": "Street width",
+      "action": "Invert contrast",
+      "result": "Street and crossing match.",
+      "explanation": "Spots may appear away from your gaze. The crossing and street have one uniform fill."
+    },
+    "item14": {
+      "title": "Mach bands",
+      "question": "Where do you see bright or dark ridges?",
+      "setting": "Ramp width",
+      "action": "Smooth transition",
+      "result": "The gray profile never reverses.",
+      "explanation": "Contrast near changes of slope can suggest bands. Inspect the graph of the gray codes."
+    },
+    "item15": {
+      "title": "White’s illusion",
+      "question": "Which gray segments look lighter?",
+      "setting": "Segment width",
+      "action": "Swap stripes",
+      "result": "Every gray segment has code 128.",
+      "explanation": "Grouping with a stripe can influence lightness. Hide the stripes to compare the two columns."
+    },
+    "item16": {
+      "title": "Kanizsa triangle",
+      "question": "Can you see edges in the gaps?",
+      "setting": "Rotation",
+      "action": "Reverse rotation",
+      "result": "Only the red boundaries were drawn.",
+      "explanation": "The gaps suggest a surface. The green triangle is a guide added for comparison."
+    },
+    "item17": {
+      "title": "Rubin’s vase",
+      "question": "Can you see faces and a vase?",
+      "setting": "Width",
+      "action": "Invert colors",
+      "result": "One contour belongs to both readings.",
+      "explanation": "Attention can switch between the central shape and the surrounding profiles."
+    },
+    "item19": {
+      "title": "Duck–rabbit",
+      "question": "What else could the bill be?",
+      "setting": "Tilt",
+      "action": "Toggle nose",
+      "result": "The bill can also be two ears.",
+      "explanation": "Look to the left for a duck and to the right for a rabbit. The eye belongs to both."
+    },
+    "item20": {
+      "title": "Penrose triangle",
+      "question": "Can you follow the three beams around the loop?",
+      "setting": "Separation",
+      "action": "Mirror",
+      "result": "Each corner suggests a different overlap.",
+      "explanation": "Local junctions can suggest a solid loop that cannot be built from those rigid beams."
+    },
+    "item21": {
+      "title": "Color contrast",
+      "question": "Do the centers look tinted?",
+      "setting": "Saturation",
+      "action": "Swap surrounds",
+      "result": "Both disks are neutral gray.",
+      "explanation": "A colored surround can shift the apparent hue of a neutral target."
+    },
+    "item22": {
+      "title": "Munker",
+      "question": "How many disk colors are there?",
+      "setting": "Stripe width",
+      "action": "Swap foreground",
+      "result": "All six disks share one color.",
+      "explanation": "Fine stripes can blend perceptually with the exposed parts of a disk."
+    },
+    "item23": {
+      "title": "Watercolor",
+      "question": "Does color fill the enclosed shape?",
+      "setting": "Contour gap",
+      "action": "Swap contours",
+      "result": "The inside and outside are white.",
+      "explanation": "Adjacent contours of different brightness may suggest a wash of color. Open a gap to compare."
+    },
+    "item24": {
+      "title": "Neon spreading",
+      "question": "Do you see a transparent disk?",
+      "setting": "Radius",
+      "action": "Change hue",
+      "result": "Only the strokes are colored.",
+      "explanation": "Aligned strokes suggest a transparent surface. Hide the dark segments to inspect the gaps."
+    },
+    "item25": {
+      "title": "Gray strawberries",
+      "question": "What color is the fruit?",
+      "setting": "Color cast",
+      "action": "Change shape",
+      "result": "The berry flesh contains only gray tones.",
+      "explanation": "Your estimate of the lighting and the familiar shape can affect the color you see."
+    },
+    "item27": {
+      "title": "Barber pole",
+      "question": "Which way do the stripes move?",
+      "setting": "Opening shape",
+      "action": "Step",
+      "result": "The sheet moves to the right.",
+      "explanation": "Endpoints slide along the boundary. Remove the mask and track the dots on the sheet."
+    },
+    "item28": {
+      "title": "Breathing square",
+      "question": "Does the square grow as it turns?",
+      "setting": "Rotation",
+      "action": "Step",
+      "result": "Side length stays at 236.",
+      "explanation": "The mask hides parts of the rotating square. The ruler stays attached to a single side."
+    },
+    "item29": {
+      "title": "Motion quartet",
+      "question": "Do the dots travel horizontally or vertically?",
+      "setting": "Width",
+      "action": "Step",
+      "result": "Two pairings fit the same frames.",
+      "explanation": "Each frame has two dots. Changing their spacing can favor the shorter apparent path."
+    },
+    "item30": {
+      "title": "Peripheral drift",
+      "question": "Shift your gaze. Do any rings turn?",
+      "setting": "Ring size",
+      "action": "Reverse order",
+      "result": "The image is stationary.",
+      "explanation": "Asymmetric light and dark sequences can suggest movement away from your gaze. Compare with the fixed guides."
+    },
+    "item31": {
+      "title": "Negative afterimage",
+      "question": "Look at the cross if comfortable, then check the gray field.",
+      "setting": "Hue",
+      "action": "Change shape",
+      "result": "The test field is neutral.",
+      "explanation": "A color may linger after exposure. Start only if comfortable. Stop at any time to see the test field."
+    },
+    "item32": {
+      "title": "Troxler fading",
+      "question": "Do any patches fade while you look at the cross?",
+      "setting": "Distance",
+      "action": "Change tint",
+      "result": "All six patches remain present.",
+      "explanation": "Stationary peripheral detail may fade. Look at a patch directly to see whether it returns."
+    },
+    "item33": {
+      "title": "Waterfall",
+      "question": "After motion stops, which way does the texture seem to move?",
+      "setting": "Speed",
+      "action": "Reverse direction",
+      "result": "The texture is now stationary.",
+      "explanation": "Exposure to motion can bias a later judgment in the opposite direction. Use the reference lines."
+    },
+    "item34": {
+      "title": "Tilt aftereffect",
+      "question": "After exposure, adjust the stripes until they look vertical.",
+      "setting": "Test angle",
+      "action": "Reverse tilt",
+      "result": "Test angle {{a}}°",
+      "explanation": "Compare a match before and after viewing a tilted grating. The red guide is vertical."
+    },
+    "item35": {
+      "title": "Numerosity",
+      "question": "After exposure, which group seems larger?",
+      "setting": "Initial counts",
+      "action": "Equalize ink",
+      "result": "Each test group has 40 dots.",
+      "explanation": "Exposure to unequal counts may change a later comparison. Dot size and density also provide cues."
+    },
+    "item36": {
+      "title": "Shepard’s tables",
+      "question": "Can one tabletop cover the other?",
+      "setting": "Rotation",
+      "action": "Toggle legs",
+      "result": "The two tops coincide.",
+      "explanation": "Legs suggest depth. The overlay uses only translation and rotation."
+    },
+    "item37": {
+      "title": "Ames room",
+      "question": "Why do the figures appear different in height?",
+      "setting": "Viewpoint",
+      "action": "Swap figures",
+      "result": "The figures have equal physical heights.",
+      "explanation": "The back wall is slanted in plan view. The more distant figure projects to a smaller height."
+    },
+    "item38": {
+      "title": "Ames window",
+      "question": "Does the window rotate or swing?",
+      "setting": "Rotation",
+      "action": "Change taper",
+      "result": "Follow the marked end in the plan view.",
+      "explanation": "The taller edge may look nearer even as it moves away. Watch the overhead pointer."
+    },
+    "item39": {
+      "title": "Hollow mask",
+      "question": "Does the face bulge toward you?",
+      "setting": "Light direction",
+      "action": "Invert relief",
+      "result": "The profile shows the true depth.",
+      "explanation": "Familiar faces can look convex even when hollow. The side section shows which way the nose points."
+    },
+    "item40": {
+      "title": "Reverspective",
+      "question": "Move the viewpoint. Which walls seem to follow you?",
+      "setting": "Viewpoint",
+      "action": "Flatten relief",
+      "result": "The painted far walls sit on the caps.",
+      "explanation": "Perspective lines suggest depth opposite to the physical relief. Compare the plan with the flat picture."
+    }
+  },
+  "a11y": {
+    "common": {
+      "controls": {
+        "resetAllHelp": "Returns the simulation to its starting state.",
+        "reveal": "Reveal",
+        "hide": "Hide evidence",
+        "explain": "Explain",
+        "close": "Close explanation",
+        "play": "Play",
+        "pause": "Pause",
+        "gallery": "All experiments",
+        "previous": "Previous",
+        "next": "Next",
+        "start": "Start · {{duration}} s",
+        "stop": "Stop",
+        "test": "Test only",
+        "preview": "Preview",
+        "choose": "Choose an experiment",
+        "position": "{{a}} of 10"
+      },
+      "responses": {
+        "resetAll": "Simulation reset to its initial state."
+      },
+      "interactionHint": "Choose a control to change the image. Reveal the evidence to test your prediction."
+    },
+    "geometry": {
+      "screenSummary": {
+        "playArea": "Two horizontal lines have fins pointing in opposite directions."
+      }
+    },
+    "light": {
+      "screenSummary": {
+        "playArea": "A gray square sits on each of two backgrounds."
+      }
+    },
+    "motion": {
+      "screenSummary": {
+        "playArea": "A wheel has eight evenly spaced spokes. Playback starts paused."
+      }
+    },
+    "depth": {
+      "screenSummary": {
+        "playArea": "Two offset squares are connected at corresponding corners."
+      }
+    }
+  },
+  "preferences": {
+    "title": "Simulation",
+    "shortTrials": "Shorten adaptation trials to 5 seconds"
+  }
+}

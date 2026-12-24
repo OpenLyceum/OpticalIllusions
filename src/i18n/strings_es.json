@@ -1,0 +1,381 @@
+{
+  "title": "Ilusiones ópticas",
+  "screens": {
+    "geometry": "Geometría",
+    "light": "Luz y color",
+    "motion": "Movimiento y adaptación",
+    "depth": "Profundidad e interpretación"
+  },
+  "experiments": {
+    "geometry": {
+      "title": "Müller-Lyer",
+      "question": "¿Puedes hacer que las dos líneas parezcan igual de largas?",
+      "setting": "Longitud inferior",
+      "action": "Invertir puntas",
+      "result": "Arriba {{a}}  ·  Abajo {{b}}",
+      "explanation": "Las puntas pueden cambiar dónde parece terminar la línea. Las guías alinean los extremos izquierdos para comparar los derechos."
+    },
+    "light": {
+      "title": "Contraste de brillo",
+      "question": "¿Qué cuadrado parece más claro?",
+      "setting": "Contraste del fondo",
+      "action": "Intercambiar fondos",
+      "result": "Ambos cuadrados tienen el código gris 128.",
+      "explanation": "El fondo influye en el brillo aparente. El puente y los dos cuadrados tienen el mismo gris."
+    },
+    "motion": {
+      "title": "Rueda de carro",
+      "question": "¿Puedes hacer que la rueda parezca girar hacia atrás?",
+      "setting": "Grados por imagen",
+      "action": "Un paso",
+      "result": "Real {{a}}°  ·  Aparente {{b}}°",
+      "explanation": "Los radios están separados 45°. Por debajo de 45° por imagen el radio más cercano parece retroceder. Sigue el radio naranja."
+    },
+    "depth": {
+      "title": "Cubo de Necker",
+      "question": "¿Qué cara parece más cercana?",
+      "setting": "Desplazamiento",
+      "action": "Cambiar cara frontal",
+      "result": "Los ocho vértices permanecen fijos.",
+      "explanation": "Las mismas líneas admiten dos interpretaciones. Ocultar las aristas detrás de la cara de color favorece una de ellas."
+    },
+    "item2": {
+      "title": "Ponzo",
+      "question": "¿Qué barra parece más larga?",
+      "setting": "Convergencia",
+      "action": "Invertir vía",
+      "result": "Ambas barras miden 152 unidades.",
+      "explanation": "Los rieles sugieren distancia. Ocúltalos para comparar los extremos."
+    },
+    "item3": {
+      "title": "Ebbinghaus",
+      "question": "¿Qué disco naranja parece mayor?",
+      "setting": "Separación",
+      "action": "Cambiar vecinos",
+      "result": "Ambos diámetros miden 72.",
+      "explanation": "Los discos vecinos dan referencias distintas de tamaño."
+    },
+    "item4": {
+      "title": "Vertical y horizontal",
+      "question": "Iguala la altura a la base.",
+      "setting": "Altura",
+      "action": "Mover unión",
+      "result": "Base 200 · Altura {{a}}",
+      "explanation": "La copia naranja de la vertical aparece bajo la base. Compara la T con la L."
+    },
+    "item5": {
+      "title": "Jastrow",
+      "question": "¿Qué banda cubriría a la otra?",
+      "setting": "Desplazamiento",
+      "action": "Invertir",
+      "result": "Las bandas coinciden.",
+      "explanation": "Un borde largo está junto a uno corto. Superpón las bandas sin cambiar su tamaño."
+    },
+    "item6": {
+      "title": "Muro de café",
+      "question": "¿Se inclinan las juntas?",
+      "setting": "Desplazamiento",
+      "action": "Cambiar juntas",
+      "result": "Las líneas rojas son horizontales.",
+      "explanation": "El desfase de las baldosas puede hacer que las juntas parezcan inclinadas."
+    },
+    "item7": {
+      "title": "Zöllner",
+      "question": "¿Se cruzarían las líneas largas?",
+      "setting": "Ángulo",
+      "action": "Invertir trazos",
+      "result": "La separación es constante.",
+      "explanation": "Los trazos oblicuos pueden cambiar la dirección aparente de las paralelas."
+    },
+    "item8": {
+      "title": "Poggendorff",
+      "question": "Alinea la diagonal a través del panel.",
+      "setting": "Altura de salida",
+      "action": "Invertir pendiente",
+      "result": "Error vertical {{a}}",
+      "explanation": "La línea fina prolonga el segmento izquierdo detrás del panel."
+    },
+    "item9": {
+      "title": "Hering",
+      "question": "¿Se curvan las líneas rojas?",
+      "setting": "Separación",
+      "action": "Girar líneas",
+      "result": "Ambas líneas son rectas.",
+      "explanation": "Los ángulos cambian a lo largo de la línea. Oculta los rayos para comparar."
+    },
+    "item10": {
+      "title": "Torres inclinadas",
+      "question": "¿Divergen las torres?",
+      "setting": "Separación",
+      "action": "Reflejar ambas",
+      "result": "Las dos vistas coinciden.",
+      "explanation": "Las imágenes idénticas sugieren una perspectiva común. Superpón sus ejes."
+    },
+    "item11": {
+      "title": "Sombra en el tablero",
+      "question": "¿Qué casilla es más clara, A o B?",
+      "setting": "Casillas claras",
+      "action": "Aislar muestras",
+      "result": "A y B tienen el mismo gris, 110.",
+      "explanation": "B es clara y está a la sombra. A es oscura y está iluminada. El puente une sus centros."
+    },
+    "item13": {
+      "title": "Cuadrícula de Hermann",
+      "question": "¿Qué ves al mirar directamente un cruce?",
+      "setting": "Ancho de calles",
+      "action": "Invertir contraste",
+      "result": "Calle y cruce coinciden.",
+      "explanation": "Pueden aparecer manchas periféricas aunque el color sea uniforme."
+    },
+    "item14": {
+      "title": "Bandas de Mach",
+      "question": "¿Dónde ves bandas brillantes u oscuras?",
+      "setting": "Anchura",
+      "action": "Suavizar transición",
+      "result": "El perfil nunca decrece.",
+      "explanation": "Los cambios de pendiente pueden sugerir bandas. Examina la gráfica."
+    },
+    "item15": {
+      "title": "Ilusión de White",
+      "question": "¿Qué segmentos parecen más claros?",
+      "setting": "Ancho",
+      "action": "Cambiar franjas",
+      "result": "Todos los grises tienen código 128.",
+      "explanation": "La agrupación con una franja influye en la claridad aparente."
+    },
+    "item16": {
+      "title": "Triángulo de Kanizsa",
+      "question": "¿Ves bordes en los huecos?",
+      "setting": "Rotación",
+      "action": "Invertir giro",
+      "result": "Solo se dibujaron los contornos rojos.",
+      "explanation": "Las aberturas sugieren una superficie. El triángulo verde es una guía añadida."
+    },
+    "item17": {
+      "title": "Copa de Rubin",
+      "question": "¿Ves rostros y una copa?",
+      "setting": "Ancho",
+      "action": "Invertir colores",
+      "result": "Un contorno permite ambas lecturas.",
+      "explanation": "La atención alterna entre la forma central y los perfiles alrededor."
+    },
+    "item19": {
+      "title": "Pato-conejo",
+      "question": "¿Qué otra cosa podría ser el pico?",
+      "setting": "Inclinación",
+      "action": "Mostrar nariz",
+      "result": "El pico también puede ser dos orejas.",
+      "explanation": "El pato mira a la izquierda y el conejo a la derecha. Comparten un ojo."
+    },
+    "item20": {
+      "title": "Triángulo de Penrose",
+      "question": "¿Puedes seguir las tres vigas?",
+      "setting": "Separación",
+      "action": "Reflejar",
+      "result": "Cada esquina sugiere otra superposición.",
+      "explanation": "Las uniones sugieren un circuito imposible de construir con esas vigas rígidas."
+    },
+    "item21": {
+      "title": "Contraste cromático",
+      "question": "¿Parecen coloreados los centros?",
+      "setting": "Saturación",
+      "action": "Cambiar fondos",
+      "result": "Ambos discos son grises neutros.",
+      "explanation": "El color del fondo puede alterar el tono aparente de un objeto neutro."
+    },
+    "item22": {
+      "title": "Munker",
+      "question": "¿Cuántos colores de disco ves?",
+      "setting": "Ancho de franjas",
+      "action": "Cambiar franjas",
+      "result": "Los seis discos tienen el mismo color.",
+      "explanation": "Las franjas finas pueden mezclarse visualmente con el disco."
+    },
+    "item23": {
+      "title": "Acuarela",
+      "question": "¿Parece que el color rellena la figura?",
+      "setting": "Separación",
+      "action": "Invertir contornos",
+      "result": "El interior y el exterior son blancos.",
+      "explanation": "Los contornos vecinos de distinto brillo pueden sugerir una capa de color."
+    },
+    "item24": {
+      "title": "Difusión de neón",
+      "question": "¿Ves un disco transparente?",
+      "setting": "Radio",
+      "action": "Cambiar tono",
+      "result": "Solo los trazos tienen color.",
+      "explanation": "Los trazos alineados sugieren una superficie transparente. Oculta los segmentos oscuros."
+    },
+    "item25": {
+      "title": "Fresas grises",
+      "question": "¿De qué color es la fruta?",
+      "setting": "Dominante",
+      "action": "Cambiar forma",
+      "result": "La pulpa solo contiene tonos grises.",
+      "explanation": "La forma familiar y la iluminación estimada pueden cambiar el color percibido."
+    },
+    "item27": {
+      "title": "Poste de barbero",
+      "question": "¿Hacia dónde se mueven las franjas?",
+      "setting": "Abertura",
+      "action": "Un paso",
+      "result": "La lámina se mueve hacia la derecha.",
+      "explanation": "Los extremos siguen el borde. Quita la máscara y observa los puntos."
+    },
+    "item28": {
+      "title": "Cuadrado que respira",
+      "question": "¿Crece el cuadrado al girar?",
+      "setting": "Rotación",
+      "action": "Un paso",
+      "result": "El lado siempre mide 236.",
+      "explanation": "La máscara oculta partes del cuadrado. La regla sigue un lado."
+    },
+    "item29": {
+      "title": "Cuarteto de movimiento",
+      "question": "¿Movimiento horizontal o vertical?",
+      "setting": "Ancho",
+      "action": "Un paso",
+      "result": "Dos trayectorias son posibles.",
+      "explanation": "Cada imagen contiene dos puntos. La distancia puede favorecer el trayecto corto."
+    },
+    "item30": {
+      "title": "Deriva periférica",
+      "question": "Mueve la mirada. ¿Giran los anillos?",
+      "setting": "Tamaño",
+      "action": "Invertir orden",
+      "result": "La imagen está quieta.",
+      "explanation": "Las secuencias asimétricas sugieren movimiento. Compara con las guías fijas."
+    },
+    "item31": {
+      "title": "Posimagen negativa",
+      "question": "Mira la cruz si te resulta cómodo y observa luego el gris.",
+      "setting": "Tono",
+      "action": "Cambiar forma",
+      "result": "El campo de prueba es neutro.",
+      "explanation": "Puede persistir un color. Detén la prueba cuando quieras para ver el campo gris."
+    },
+    "item32": {
+      "title": "Efecto Troxler",
+      "question": "¿Desaparecen manchas al mirar la cruz?",
+      "setting": "Distancia",
+      "action": "Cambiar tono",
+      "result": "Las seis manchas siguen presentes.",
+      "explanation": "El detalle periférico estático puede desvanecerse. Mira una mancha directamente."
+    },
+    "item33": {
+      "title": "Cascada",
+      "question": "Tras la pausa, ¿hacia dónde parece moverse la textura?",
+      "setting": "Velocidad",
+      "action": "Invertir dirección",
+      "result": "La textura está quieta.",
+      "explanation": "El movimiento puede favorecer una sensación posterior de movimiento opuesto."
+    },
+    "item34": {
+      "title": "Inclinación residual",
+      "question": "Tras la exposición, ajusta las franjas a la vertical.",
+      "setting": "Ángulo de prueba",
+      "action": "Invertir ángulo",
+      "result": "Ángulo de prueba {{a}}°",
+      "explanation": "Compara antes y después de ver franjas inclinadas. La guía roja es vertical."
+    },
+    "item35": {
+      "title": "Numerosidad",
+      "question": "Tras la exposición, ¿qué grupo parece más numeroso?",
+      "setting": "Cantidades iniciales",
+      "action": "Igualar tinta",
+      "result": "Cada grupo de prueba tiene 40 puntos.",
+      "explanation": "El número inicial, el tamaño y la densidad pueden influir en el juicio."
+    },
+    "item36": {
+      "title": "Mesas de Shepard",
+      "question": "¿Puede una cubierta tapar a la otra?",
+      "setting": "Rotación",
+      "action": "Mostrar patas",
+      "result": "Las dos cubiertas coinciden.",
+      "explanation": "Las patas sugieren profundidad. La superposición solo gira y traslada la figura."
+    },
+    "item37": {
+      "title": "Habitación de Ames",
+      "question": "¿Por qué parecen tener distinta altura?",
+      "setting": "Punto de vista",
+      "action": "Cambiar figuras",
+      "result": "Las figuras tienen la misma altura real.",
+      "explanation": "La pared trasera es oblicua. La figura más distante se proyecta más pequeña."
+    },
+    "item38": {
+      "title": "Ventana de Ames",
+      "question": "¿La ventana gira u oscila?",
+      "setting": "Rotación",
+      "action": "Cambiar forma",
+      "result": "Sigue el extremo marcado en la vista superior.",
+      "explanation": "El lado alto puede parecer más cercano incluso al alejarse."
+    },
+    "item39": {
+      "title": "Máscara hueca",
+      "question": "¿Sobresale la cara hacia ti?",
+      "setting": "Iluminación",
+      "action": "Invertir relieve",
+      "result": "El perfil muestra la profundidad real.",
+      "explanation": "Una cara hueca puede parecer convexa. Observa la nariz de perfil."
+    },
+    "item40": {
+      "title": "Perspectiva invertida",
+      "question": "Cambia el punto de vista. ¿Qué paredes te siguen?",
+      "setting": "Punto de vista",
+      "action": "Aplanar",
+      "result": "El fondo está pintado en las caras delanteras.",
+      "explanation": "La perspectiva pintada sugiere una profundidad opuesta al relieve real."
+    }
+  },
+  "a11y": {
+    "common": {
+      "controls": {
+        "resetAllHelp": "Devuelve la simulación a su estado inicial.",
+        "reveal": "Revelar",
+        "hide": "Ocultar pistas",
+        "explain": "Explicar",
+        "close": "Cerrar explicación",
+        "play": "Reproducir",
+        "pause": "Pausa",
+        "gallery": "Experimentos",
+        "previous": "Anterior",
+        "next": "Siguiente",
+        "start": "Iniciar · {{duration}} s",
+        "stop": "Detener",
+        "test": "Solo prueba",
+        "preview": "Vista previa",
+        "choose": "Elige un experimento",
+        "position": "{{a}} de 10"
+      },
+      "responses": {
+        "resetAll": "La simulación se ha restablecido a su estado inicial."
+      },
+      "interactionHint": "Cambia la imagen y revela las pistas para comprobar tu predicción."
+    },
+    "geometry": {
+      "screenSummary": {
+        "playArea": "Dos líneas horizontales tienen puntas en sentidos opuestos."
+      }
+    },
+    "light": {
+      "screenSummary": {
+        "playArea": "Hay un cuadrado gris en cada fondo."
+      }
+    },
+    "motion": {
+      "screenSummary": {
+        "playArea": "La rueda tiene ocho radios equidistantes. La reproducción empieza en pausa."
+      }
+    },
+    "depth": {
+      "screenSummary": {
+        "playArea": "Dos cuadrados desplazados están unidos por sus vértices correspondientes."
+      }
+    }
+  },
+  "preferences": {
+    "title": "Simulación",
+    "shortTrials": "Acortar las pruebas de adaptación a 5 segundos"
+  }
+}
