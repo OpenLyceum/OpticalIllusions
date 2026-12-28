@@ -1,4 +1,4 @@
-import { DerivedProperty } from "scenerystack/axon";
+import { DerivedProperty, type TReadOnlyProperty } from "scenerystack/axon";
 import { StringUtils } from "scenerystack/phetcommon";
 import { ScreenSummaryContent } from "scenerystack/sim";
 import { StringManager } from "../../i18n/StringManager.js";
@@ -8,6 +8,11 @@ export function describeActivity(family: Family, activity: Activity) {
   const items = StringManager.getInstance().getExperimentsStrings();
   const key = activity.id === catalog[family][0] ? family : `item${activity.id}`;
   const strings = items[key as keyof typeof items];
+  // What is drawn, for people who cannot see it. The opening experiment's is its screen's own summary.
+  const descriptionStringProperty: TReadOnlyProperty<string> =
+    "descriptionStringProperty" in strings
+      ? strings.descriptionStringProperty
+      : StringManager.getInstance().getA11yStrings()[family].screenSummary.playAreaStringProperty;
   const evidenceProperty = new DerivedProperty(
     [strings.resultStringProperty, activity.settingProperty],
     (pattern, v) => {
@@ -27,11 +32,12 @@ export function describeActivity(family: Family, activity: Activity) {
       }
     },
   );
-  return { strings, evidenceProperty };
+  return { strings, descriptionStringProperty, evidenceProperty };
 }
 export class LabScreenSummaryContent extends ScreenSummaryContent {
   public constructor(model: LabModel, items: ReturnType<typeof describeActivity>[]) {
-    const manager = StringManager.getInstance();
+    const { playAreaPatternStringProperty, interactionHintStringProperty } =
+      StringManager.getInstance().getLabA11yStrings();
     const details = items.map(
       ({ strings, evidenceProperty }, i) =>
         new DerivedProperty(
@@ -41,8 +47,18 @@ export class LabScreenSummaryContent extends ScreenSummaryContent {
     );
     super({
       playAreaContent: DerivedProperty.deriveAny(
-        [model.indexProperty, ...items.map((item) => item.strings.titleStringProperty)],
-        () => atIndex(items, model.indexProperty.value).strings.titleStringProperty.value,
+        [
+          model.indexProperty,
+          playAreaPatternStringProperty,
+          ...items.flatMap((item) => [item.strings.titleStringProperty, item.descriptionStringProperty]),
+        ],
+        () => {
+          const { strings, descriptionStringProperty } = atIndex(items, model.indexProperty.value);
+          return StringUtils.fillIn(playAreaPatternStringProperty.value, {
+            title: strings.titleStringProperty.value,
+            description: descriptionStringProperty.value,
+          });
+        },
       ),
       controlAreaContent: DerivedProperty.deriveAny(
         [model.indexProperty, ...items.map((item) => item.strings.settingStringProperty)],
@@ -52,7 +68,7 @@ export class LabScreenSummaryContent extends ScreenSummaryContent {
         [model.indexProperty, ...details],
         () => atIndex(details, model.indexProperty.value).value,
       ),
-      interactionHintContent: manager.getLabA11yStrings().interactionHintStringProperty,
+      interactionHintContent: interactionHintStringProperty,
     });
   }
 }

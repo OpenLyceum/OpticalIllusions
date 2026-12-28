@@ -55,6 +55,8 @@ export class Activity {
   public readonly playingProperty = new BooleanProperty(false);
   public readonly angleProperty = new NumberProperty(0);
   public readonly timeProperty = new NumberProperty(0);
+  /** How far the waterfall texture has moved down, in drawing units. */
+  public readonly travelProperty = new NumberProperty(0);
   public readonly testProperty = new BooleanProperty(false);
   public readonly timed: boolean;
   public readonly animated: boolean;
@@ -99,7 +101,13 @@ export class Activity {
       return;
     }
     if (this.timed) {
-      this.timeProperty.value = Math.min(this.durationProperty.value, this.timeProperty.value + dt);
+      const before = this.timeProperty.value;
+      this.timeProperty.value = Math.min(this.durationProperty.value, before + dt);
+      if (this.id === 33) {
+        // Summed as it goes, so changing the speed or direction afterwards leaves the texture where it stopped.
+        const speed = (18 + 0.6 * this.settingProperty.value) * (this.reversedProperty.value ? -1 : 1);
+        this.travelProperty.value += speed * (this.timeProperty.value - before);
+      }
       if (this.timeProperty.value >= this.durationProperty.value - 1e-9) {
         this.stop();
       }
@@ -125,6 +133,7 @@ export class Activity {
       this.explainingProperty,
       this.playingProperty,
       this.timeProperty,
+      this.travelProperty,
       this.testProperty,
     ];
   }

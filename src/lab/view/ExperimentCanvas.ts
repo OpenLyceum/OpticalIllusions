@@ -23,6 +23,7 @@ export class ExperimentCanvas extends CanvasNode {
       show: activity.revealedProperty.value,
       flip: activity.reversedProperty.value,
       t: activity.timeProperty.value,
+      travel: activity.travelProperty.value,
       test: activity.testProperty.value,
     });
     const initial = state();
@@ -33,6 +34,7 @@ export class ExperimentCanvas extends CanvasNode {
         activity.revealedProperty,
         activity.reversedProperty,
         activity.timeProperty,
+        activity.travelProperty,
         activity.testProperty,
       ]) {
         property.lazyLink(() => this.invalidatePaint());

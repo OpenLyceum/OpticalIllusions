@@ -148,9 +148,8 @@ export const motion: Record<number, Paint> = {
     }
     cross(d);
   },
-  33: (d, { v, t, flip, show }) => {
+  33: (d, { travel, show }) => {
     d.rect(0, 0, 660, 420, gray(171));
-    const travel = t * (18 + v * 0.6) * (flip ? -1 : 1);
     for (let i = 0; i < 460; i++) {
       const x = ((i * 239) % 680) - 15,
         y = ((((i * 137 + travel) % 440) + 440) % 440) - 10;

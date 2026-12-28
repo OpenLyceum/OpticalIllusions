@@ -45,7 +45,8 @@
       "setting": "Convergencia",
       "action": "Invertir vía",
       "result": "Ambas barras miden 152 unidades.",
-      "explanation": "Los rieles sugieren distancia. Ocúltalos para comparar los extremos."
+      "explanation": "Los rieles sugieren distancia. Ocúltalos para comparar los extremos.",
+      "description": "Dos barras horizontales naranjas, una encima de otra, sobre unas vías que se estrechan hacia arriba."
     },
     "item3": {
       "title": "Ebbinghaus",
@@ -53,7 +54,8 @@
       "setting": "Separación",
       "action": "Cambiar vecinos",
       "result": "Ambos diámetros miden 72.",
-      "explanation": "Los discos vecinos dan referencias distintas de tamaño."
+      "explanation": "Los discos vecinos dan referencias distintas de tamaño.",
+      "description": "Dos discos naranjas, uno al lado del otro. A uno lo rodean seis discos oscuros grandes y al otro seis pequeños."
     },
     "item4": {
       "title": "Vertical y horizontal",
@@ -61,7 +63,8 @@
       "setting": "Altura",
       "action": "Mover unión",
       "result": "Base 200 · Altura {{a}}",
-      "explanation": "La copia naranja de la vertical aparece bajo la base. Compara la T con la L."
+      "explanation": "La copia naranja de la vertical aparece bajo la base. Compara la T con la L.",
+      "description": "Una línea vertical se apoya en el centro de una línea horizontal, como una T invertida."
     },
     "item5": {
       "title": "Jastrow",
@@ -69,15 +72,17 @@
       "setting": "Desplazamiento",
       "action": "Invertir",
       "result": "Las bandas coinciden.",
-      "explanation": "Un borde largo está junto a uno corto. Superpón las bandas sin cambiar su tamaño."
+      "explanation": "Un borde largo está junto a uno corto. Superpón las bandas sin cambiar su tamaño.",
+      "description": "Dos bandas curvas, como trozos de un anillo, están una encima de otra y algo desplazadas."
     },
     "item6": {
       "title": "Muro de café",
       "question": "¿Se inclinan las juntas?",
       "setting": "Desplazamiento",
       "action": "Cambiar juntas",
-      "result": "Las líneas rojas son horizontales.",
-      "explanation": "El desfase de las baldosas puede hacer que las juntas parezcan inclinadas."
+      "result": "Las líneas naranjas son horizontales.",
+      "explanation": "El desfase de las baldosas puede hacer que las juntas parezcan inclinadas.",
+      "description": "Hileras de baldosas blancas y negras separadas por finas juntas grises. Una de cada dos hileras está desplazada."
     },
     "item7": {
       "title": "Zöllner",
@@ -85,7 +90,8 @@
       "setting": "Ángulo",
       "action": "Invertir trazos",
       "result": "La separación es constante.",
-      "explanation": "Los trazos oblicuos pueden cambiar la dirección aparente de las paralelas."
+      "explanation": "Los trazos oblicuos pueden cambiar la dirección aparente de las paralelas.",
+      "description": "Ocho líneas verticales largas están cruzadas por muchos trazos cortos inclinados, en sentidos opuestos en líneas vecinas."
     },
     "item8": {
       "title": "Poggendorff",
@@ -93,15 +99,17 @@
       "setting": "Altura de salida",
       "action": "Invertir pendiente",
       "result": "Error vertical {{a}}",
-      "explanation": "La línea fina prolonga el segmento izquierdo detrás del panel."
+      "explanation": "La línea fina prolonga el segmento izquierdo detrás del panel.",
+      "description": "Una línea inclinada pasa por detrás de un panel gris vertical. Otra línea inclinada sale por el otro lado."
     },
     "item9": {
       "title": "Hering",
-      "question": "¿Se curvan las líneas rojas?",
+      "question": "¿Se curvan las líneas naranjas?",
       "setting": "Separación",
       "action": "Girar líneas",
       "result": "Ambas líneas son rectas.",
-      "explanation": "Los ángulos cambian a lo largo de la línea. Oculta los rayos para comparar."
+      "explanation": "Los ángulos cambian a lo largo de la línea. Oculta los rayos para comparar.",
+      "description": "Dos líneas verticales naranjas a ambos lados del centro de un abanico de rayos finos."
     },
     "item10": {
       "title": "Torres inclinadas",
@@ -109,7 +117,8 @@
       "setting": "Separación",
       "action": "Reflejar ambas",
       "result": "Las dos vistas coinciden.",
-      "explanation": "Las imágenes idénticas sugieren una perspectiva común. Superpón sus ejes."
+      "explanation": "Las imágenes idénticas sugieren una perspectiva común. Superpón sus ejes.",
+      "description": "Dos imágenes de una torre alta vista desde abajo e inclinada a la derecha, una al lado de la otra."
     },
     "item11": {
       "title": "Sombra en el tablero",
@@ -117,7 +126,8 @@
       "setting": "Casillas claras",
       "action": "Aislar muestras",
       "result": "A y B tienen el mismo gris, 110.",
-      "explanation": "B es clara y está a la sombra. A es oscura y está iluminada. El puente une sus centros."
+      "explanation": "B es clara y está a la sombra. A es oscura y está iluminada. El puente une sus centros.",
+      "description": "Un cilindro proyecta una sombra suave sobre un tablero de ajedrez inclinado. La casilla A está fuera de la sombra y la B dentro."
     },
     "item13": {
       "title": "Cuadrícula de Hermann",
@@ -125,7 +135,8 @@
       "setting": "Ancho de calles",
       "action": "Invertir contraste",
       "result": "Calle y cruce coinciden.",
-      "explanation": "Pueden aparecer manchas periféricas aunque el color sea uniforme."
+      "explanation": "Pueden aparecer manchas periféricas aunque el color sea uniforme.",
+      "description": "Una cuadrícula de cuadrados negros separados por calles blancas que se cruzan en ángulo recto."
     },
     "item14": {
       "title": "Bandas de Mach",
@@ -133,7 +144,8 @@
       "setting": "Anchura",
       "action": "Suavizar transición",
       "result": "El perfil nunca decrece.",
-      "explanation": "Los cambios de pendiente pueden sugerir bandas. Examina la gráfica."
+      "explanation": "Los cambios de pendiente pueden sugerir bandas. Examina la gráfica.",
+      "description": "Una zona oscura a la izquierda pasa a una zona clara a la derecha mediante una rampa gradual de gris."
     },
     "item15": {
       "title": "Ilusión de White",
@@ -141,15 +153,17 @@
       "setting": "Ancho",
       "action": "Cambiar franjas",
       "result": "Todos los grises tienen código 128.",
-      "explanation": "La agrupación con una franja influye en la claridad aparente."
+      "explanation": "La agrupación con una franja influye en la claridad aparente.",
+      "description": "Franjas horizontales blancas y negras llenan la imagen. Unos segmentos grises sustituyen parte de las franjas negras a la izquierda y de las blancas a la derecha."
     },
     "item16": {
       "title": "Triángulo de Kanizsa",
       "question": "¿Ves bordes en los huecos?",
       "setting": "Rotación",
       "action": "Invertir giro",
-      "result": "Solo se dibujaron los contornos rojos.",
-      "explanation": "Las aberturas sugieren una superficie. El triángulo verde es una guía añadida."
+      "result": "Solo se dibujaron los contornos naranjas.",
+      "explanation": "Las aberturas sugieren una superficie. El triángulo verde es una guía añadida.",
+      "description": "Tres discos oscuros, cada uno con una porción recortada, están en los vértices de un triángulo. Los recortes miran al centro."
     },
     "item17": {
       "title": "Copa de Rubin",
@@ -157,7 +171,8 @@
       "setting": "Ancho",
       "action": "Invertir colores",
       "result": "Un contorno permite ambas lecturas.",
-      "explanation": "La atención alterna entre la forma central y los perfiles alrededor."
+      "explanation": "La atención alterna entre la forma central y los perfiles alrededor.",
+      "description": "Una figura clara ocupa el centro de un fondo oscuro. Sus bordes izquierdo y derecho son simétricos."
     },
     "item19": {
       "title": "Pato-conejo",
@@ -165,7 +180,8 @@
       "setting": "Inclinación",
       "action": "Mostrar nariz",
       "result": "El pico también puede ser dos orejas.",
-      "explanation": "El pato mira a la izquierda y el conejo a la derecha. Comparten un ojo."
+      "explanation": "El pato mira a la izquierda y el conejo a la derecha. Comparten un ojo.",
+      "description": "Una cabeza de animal dibujada tiene un ojo en el centro y dos formas largas y redondeadas que apuntan a la izquierda."
     },
     "item20": {
       "title": "Triángulo de Penrose",
@@ -173,7 +189,8 @@
       "setting": "Separación",
       "action": "Reflejar",
       "result": "Cada esquina sugiere otra superposición.",
-      "explanation": "Las uniones sugieren un circuito imposible de construir con esas vigas rígidas."
+      "explanation": "Las uniones sugieren un circuito imposible de construir con esas vigas rígidas.",
+      "description": "Tres vigas rectas, cada una de un color, se unen en los vértices y forman un triángulo."
     },
     "item21": {
       "title": "Contraste cromático",
@@ -181,7 +198,8 @@
       "setting": "Saturación",
       "action": "Cambiar fondos",
       "result": "Ambos discos son grises neutros.",
-      "explanation": "El color del fondo puede alterar el tono aparente de un objeto neutro."
+      "explanation": "El color del fondo puede alterar el tono aparente de un objeto neutro.",
+      "description": "Un disco en el centro de un campo naranja a la izquierda y otro en el centro de un campo azul a la derecha."
     },
     "item22": {
       "title": "Munker",
@@ -189,7 +207,8 @@
       "setting": "Ancho de franjas",
       "action": "Cambiar franjas",
       "result": "Los seis discos tienen el mismo color.",
-      "explanation": "Las franjas finas pueden mezclarse visualmente con el disco."
+      "explanation": "Las franjas finas pueden mezclarse visualmente con el disco.",
+      "description": "Seis discos entre finas franjas horizontales rosas y azules. Las franjas rosas pasan por delante de unos discos y las azules por delante de los otros."
     },
     "item23": {
       "title": "Acuarela",
@@ -197,7 +216,8 @@
       "setting": "Separación",
       "action": "Invertir contornos",
       "result": "El interior y el exterior son blancos.",
-      "explanation": "Los contornos vecinos de distinto brillo pueden sugerir una capa de color."
+      "explanation": "Los contornos vecinos de distinto brillo pueden sugerir una capa de color.",
+      "description": "Un contorno cerrado y ondulado sobre blanco tiene una línea violeta oscura por fuera y una línea naranja justo por dentro."
     },
     "item24": {
       "title": "Difusión de neón",
@@ -205,7 +225,8 @@
       "setting": "Radio",
       "action": "Cambiar tono",
       "result": "Solo los trazos tienen color.",
-      "explanation": "Los trazos alineados sugieren una superficie transparente. Oculta los segmentos oscuros."
+      "explanation": "Los trazos alineados sugieren una superficie transparente. Oculta los segmentos oscuros.",
+      "description": "Un patrón regular de cruces oscuras cubre la imagen. Dentro de un círculo central, los trazos son azules."
     },
     "item25": {
       "title": "Fresas grises",
@@ -213,7 +234,8 @@
       "setting": "Dominante",
       "action": "Cambiar forma",
       "result": "La pulpa solo contiene tonos grises.",
-      "explanation": "La forma familiar y la iluminación estimada pueden cambiar el color percibido."
+      "explanation": "La forma familiar y la iluminación estimada pueden cambiar el color percibido.",
+      "description": "Tres fresas con hojas en un plato. El plato y el fondo tienen un fuerte tinte turquesa."
     },
     "item27": {
       "title": "Poste de barbero",
@@ -221,7 +243,8 @@
       "setting": "Abertura",
       "action": "Un paso",
       "result": "La lámina se mueve hacia la derecha.",
-      "explanation": "Los extremos siguen el borde. Quita la máscara y observa los puntos."
+      "explanation": "Los extremos siguen el borde. Quita la máscara y observa los puntos.",
+      "description": "Se ven franjas diagonales a través de una ventana alta y estrecha de esquinas redondeadas. La reproducción empieza en pausa."
     },
     "item28": {
       "title": "Cuadrado que respira",
@@ -229,7 +252,8 @@
       "setting": "Rotación",
       "action": "Un paso",
       "result": "El lado siempre mide 236.",
-      "explanation": "La máscara oculta partes del cuadrado. La regla sigue un lado."
+      "explanation": "La máscara oculta partes del cuadrado. La regla sigue un lado.",
+      "description": "Una máscara en forma de cruz tapa el centro de un cuadrado y solo deja ver partes cercanas a sus vértices. La reproducción empieza en pausa."
     },
     "item29": {
       "title": "Cuarteto de movimiento",
@@ -237,7 +261,8 @@
       "setting": "Ancho",
       "action": "Un paso",
       "result": "Dos trayectorias son posibles.",
-      "explanation": "Cada imagen contiene dos puntos. La distancia puede favorecer el trayecto corto."
+      "explanation": "Cada imagen contiene dos puntos. La distancia puede favorecer el trayecto corto.",
+      "description": "Dos puntos en vértices opuestos de un rectángulo invisible. En la imagen siguiente están en los otros dos vértices. La reproducción empieza en pausa."
     },
     "item30": {
       "title": "Deriva periférica",
@@ -245,7 +270,8 @@
       "setting": "Tamaño",
       "action": "Invertir orden",
       "result": "La imagen está quieta.",
-      "explanation": "Las secuencias asimétricas sugieren movimiento. Compara con las guías fijas."
+      "explanation": "Las secuencias asimétricas sugieren movimiento. Compara con las guías fijas.",
+      "description": "Seis anillos divididos en segmentos que se repiten en el orden negro, gris oscuro, blanco y gris claro, con una pequeña cruz en el centro de la imagen."
     },
     "item31": {
       "title": "Posimagen negativa",
@@ -253,7 +279,8 @@
       "setting": "Tono",
       "action": "Cambiar forma",
       "result": "El campo de prueba es neutro.",
-      "explanation": "Puede persistir un color. Detén la prueba cuando quieras para ver el campo gris."
+      "explanation": "Puede persistir un color. Detén la prueba cuando quieras para ver el campo gris.",
+      "description": "Un disco de color vivo sobre un campo gris tiene una pequeña cruz en el centro. Tras la prueba solo quedan el campo gris y la cruz."
     },
     "item32": {
       "title": "Efecto Troxler",
@@ -261,7 +288,8 @@
       "setting": "Distancia",
       "action": "Cambiar tono",
       "result": "Las seis manchas siguen presentes.",
-      "explanation": "El detalle periférico estático puede desvanecerse. Mira una mancha directamente."
+      "explanation": "El detalle periférico estático puede desvanecerse. Mira una mancha directamente.",
+      "description": "Seis manchas violetas suaves y difusas rodean una pequeña cruz sobre un campo gris."
     },
     "item33": {
       "title": "Cascada",
@@ -269,7 +297,8 @@
       "setting": "Velocidad",
       "action": "Invertir dirección",
       "result": "La textura está quieta.",
-      "explanation": "El movimiento puede favorecer una sensación posterior de movimiento opuesto."
+      "explanation": "El movimiento puede favorecer una sensación posterior de movimiento opuesto.",
+      "description": "Una textura densa de trazos grises cortos llena la imagen tras una pequeña cruz. Durante la prueba la textura se desplaza hacia abajo."
     },
     "item34": {
       "title": "Inclinación residual",
@@ -277,7 +306,8 @@
       "setting": "Ángulo de prueba",
       "action": "Invertir ángulo",
       "result": "Ángulo de prueba {{a}}°",
-      "explanation": "Compara antes y después de ver franjas inclinadas. La guía roja es vertical."
+      "explanation": "Compara antes y después de ver franjas inclinadas. La guía naranja es vertical.",
+      "description": "Una ventana redonda muestra franjas grises paralelas tras una pequeña cruz. Durante la prueba las franjas se inclinan a la derecha."
     },
     "item35": {
       "title": "Numerosidad",
@@ -285,7 +315,8 @@
       "setting": "Cantidades iniciales",
       "action": "Igualar tinta",
       "result": "Cada grupo de prueba tiene 40 puntos.",
-      "explanation": "El número inicial, el tamaño y la densidad pueden influir en el juicio."
+      "explanation": "El número inicial, el tamaño y la densidad pueden influir en el juicio.",
+      "description": "Dos grupos de puntos a izquierda y derecha de una pequeña cruz. Durante la prueba, el grupo izquierdo tiene muchos menos puntos que el derecho."
     },
     "item36": {
       "title": "Mesas de Shepard",
@@ -293,7 +324,8 @@
       "setting": "Rotación",
       "action": "Mostrar patas",
       "result": "Las dos cubiertas coinciden.",
-      "explanation": "Las patas sugieren profundidad. La superposición solo gira y traslada la figura."
+      "explanation": "Las patas sugieren profundidad. La superposición solo gira y traslada la figura.",
+      "description": "Dos mesas con tableros de cuatro lados dibujadas en perspectiva. La de la izquierda está a lo ancho y la de la derecha está girada."
     },
     "item37": {
       "title": "Habitación de Ames",
@@ -301,7 +333,8 @@
       "setting": "Punto de vista",
       "action": "Cambiar figuras",
       "result": "Las figuras tienen la misma altura real.",
-      "explanation": "La pared trasera es oblicua. La figura más distante se proyecta más pequeña."
+      "explanation": "La pared trasera es oblicua. La figura más distante se proyecta más pequeña.",
+      "description": "Dos personas están en los rincones del fondo de una habitación con suelo de baldosas. La de la izquierda parece mucho más alta."
     },
     "item38": {
       "title": "Ventana de Ames",
@@ -309,7 +342,8 @@
       "setting": "Rotación",
       "action": "Cambiar forma",
       "result": "Sigue el extremo marcado en la vista superior.",
-      "explanation": "El lado alto puede parecer más cercano incluso al alejarse."
+      "explanation": "El lado alto puede parecer más cercano incluso al alejarse.",
+      "description": "Un marco de ventana es más alto por un lado que por el otro. Gira alrededor de un eje vertical. La reproducción empieza en pausa."
     },
     "item39": {
       "title": "Máscara hueca",
@@ -317,7 +351,8 @@
       "setting": "Iluminación",
       "action": "Invertir relieve",
       "result": "El perfil muestra la profundidad real.",
-      "explanation": "Una cara hueca puede parecer convexa. Observa la nariz de perfil."
+      "explanation": "Una cara hueca puede parecer convexa. Observa la nariz de perfil.",
+      "description": "Un rostro gris, iluminado desde un lado, mira de frente."
     },
     "item40": {
       "title": "Perspectiva invertida",
@@ -325,7 +360,8 @@
       "setting": "Punto de vista",
       "action": "Aplanar",
       "result": "El fondo está pintado en las caras delanteras.",
-      "explanation": "La perspectiva pintada sugiere una profundidad opuesta al relieve real."
+      "explanation": "La perspectiva pintada sugiere una profundidad opuesta al relieve real.",
+      "description": "Dos imágenes, una al lado de la otra, muestran pasillos que llevan a una puerta, dibujados con paredes que convergen."
     }
   },
   "a11y": {
@@ -351,7 +387,14 @@
       "responses": {
         "resetAll": "La simulación se ha restablecido a su estado inicial."
       },
-      "interactionHint": "Cambia la imagen y revela las pistas para comprobar tu predicción."
+      "interactionHint": "Cambia la imagen y revela las pistas para comprobar tu predicción.",
+      "playAreaPattern": "{{title}}. {{description}}",
+      "values": {
+        "percent": "{{value}} por ciento",
+        "degrees": "{{value}} grados",
+        "units": "{{value}} unidades",
+        "grayLevels": "{{value}} niveles de gris"
+      }
     },
     "geometry": {
       "screenSummary": {

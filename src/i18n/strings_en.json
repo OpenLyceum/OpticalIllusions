@@ -45,7 +45,8 @@
       "setting": "Convergence",
       "action": "Invert track",
       "result": "Both bars span 152 units.",
-      "explanation": "Converging rails suggest distance. Hide the rails to compare the ends."
+      "explanation": "Converging rails suggest distance. Hide the rails to compare the ends.",
+      "description": "Two orange horizontal bars lie one above the other on railway tracks that narrow toward the top."
     },
     "item3": {
       "title": "Ebbinghaus",
@@ -53,7 +54,8 @@
       "setting": "Gap",
       "action": "Swap neighbors",
       "result": "Both diameters are 72.",
-      "explanation": "Nearby disks provide different size references. Compare the disks without neighbors."
+      "explanation": "Nearby disks provide different size references. Compare the disks without neighbors.",
+      "description": "Two orange disks sit side by side. One is ringed by six large dark disks, the other by six small ones."
     },
     "item4": {
       "title": "Vertical and horizontal",
@@ -61,7 +63,8 @@
       "setting": "Height",
       "action": "Move junction",
       "result": "Base 200 · Height {{a}}",
-      "explanation": "The orange copy of the upright lies below the base. Compare the T with the L."
+      "explanation": "The orange copy of the upright lies below the base. Compare the T with the L.",
+      "description": "A vertical line stands on the middle of a horizontal base line, like an upside-down T."
     },
     "item5": {
       "title": "Jastrow",
@@ -69,15 +72,17 @@
       "setting": "Stagger",
       "action": "Reverse offset",
       "result": "The strips coincide.",
-      "explanation": "The long outer edge sits beside a shorter inner edge. Overlay the two strips without scaling."
+      "explanation": "The long outer edge sits beside a shorter inner edge. Overlay the two strips without scaling.",
+      "description": "Two curved strips, each like a slice of a ring, are stacked with one slightly to the side of the other."
     },
     "item6": {
       "title": "Café Wall",
       "question": "Do the mortar lines slope?",
       "setting": "Row offset",
       "action": "Change mortar",
-      "result": "The red lines are horizontal.",
-      "explanation": "Offset tile edges can make the mortar look tilted. Align the rows and compare."
+      "result": "The orange lines are horizontal.",
+      "explanation": "Offset tile edges can make the mortar look tilted. Align the rows and compare.",
+      "description": "Rows of black and white tiles are separated by thin gray lines of mortar. Every other row is shifted sideways."
     },
     "item7": {
       "title": "Zöllner",
@@ -85,7 +90,8 @@
       "setting": "Crossing angle",
       "action": "Reverse strokes",
       "result": "The separation is constant.",
-      "explanation": "Short oblique marks can change the apparent directions of parallel lines."
+      "explanation": "Short oblique marks can change the apparent directions of parallel lines.",
+      "description": "Eight long vertical lines are crossed by many short slanted strokes, which lean opposite ways on neighboring lines."
     },
     "item8": {
       "title": "Poggendorff",
@@ -93,15 +99,17 @@
       "setting": "Exit height",
       "action": "Reflect slope",
       "result": "Vertical error {{a}}",
-      "explanation": "The panel hides the path between the segments. The thin line continues the left segment."
+      "explanation": "The panel hides the path between the segments. The thin line continues the left segment.",
+      "description": "A slanted line runs behind a wide gray vertical panel. A second slanted line comes out on the other side."
     },
     "item9": {
       "title": "Hering",
-      "question": "Do the red lines bend?",
+      "question": "Do the orange lines bend?",
       "setting": "Separation",
       "action": "Rotate lines",
       "result": "Both lines are straight.",
-      "explanation": "The crossings change angle along each line. Remove the rays to inspect the pair."
+      "explanation": "The crossings change angle along each line. Remove the rays to inspect the pair.",
+      "description": "Two orange vertical lines stand on either side of the center of a fan of thin rays."
     },
     "item10": {
       "title": "Leaning towers",
@@ -109,7 +117,8 @@
       "setting": "Spacing",
       "action": "Reflect both",
       "result": "The two views coincide.",
-      "explanation": "The identical crops suggest a shared perspective. Superimpose their axes to check."
+      "explanation": "The identical crops suggest a shared perspective. Superimpose their axes to check.",
+      "description": "Two pictures of a tall tower, seen from below and leaning to the right, stand side by side."
     },
     "item11": {
       "title": "Checker shadow",
@@ -117,7 +126,8 @@
       "setting": "Light tiles",
       "action": "Isolate samples",
       "result": "A and B have the same gray code, 110.",
-      "explanation": "B is a light tile in shade. A is a dark tile in light. The bridge connects their matching centers."
+      "explanation": "B is a light tile in shade. A is a dark tile in light. The bridge connects their matching centers.",
+      "description": "A cylinder casts a soft shadow across a tilted checkerboard. Tile A is outside the shadow and tile B is inside it."
     },
     "item13": {
       "title": "Hermann grid",
@@ -125,7 +135,8 @@
       "setting": "Street width",
       "action": "Invert contrast",
       "result": "Street and crossing match.",
-      "explanation": "Spots may appear away from your gaze. The crossing and street have one uniform fill."
+      "explanation": "Spots may appear away from your gaze. The crossing and street have one uniform fill.",
+      "description": "A grid of black squares is separated by white streets that cross at right angles."
     },
     "item14": {
       "title": "Mach bands",
@@ -133,7 +144,8 @@
       "setting": "Ramp width",
       "action": "Smooth transition",
       "result": "The gray profile never reverses.",
-      "explanation": "Contrast near changes of slope can suggest bands. Inspect the graph of the gray codes."
+      "explanation": "Contrast near changes of slope can suggest bands. Inspect the graph of the gray codes.",
+      "description": "A dark area on the left blends into a light area on the right through a gradual ramp of gray."
     },
     "item15": {
       "title": "White’s illusion",
@@ -141,15 +153,17 @@
       "setting": "Segment width",
       "action": "Swap stripes",
       "result": "Every gray segment has code 128.",
-      "explanation": "Grouping with a stripe can influence lightness. Hide the stripes to compare the two columns."
+      "explanation": "Grouping with a stripe can influence lightness. Hide the stripes to compare the two columns.",
+      "description": "Black and white horizontal stripes fill the picture. Gray segments replace part of the black stripes on the left and of the white stripes on the right."
     },
     "item16": {
       "title": "Kanizsa triangle",
       "question": "Can you see edges in the gaps?",
       "setting": "Rotation",
       "action": "Reverse rotation",
-      "result": "Only the red boundaries were drawn.",
-      "explanation": "The gaps suggest a surface. The green triangle is a guide added for comparison."
+      "result": "Only the orange boundaries were drawn.",
+      "explanation": "The gaps suggest a surface. The green triangle is a guide added for comparison.",
+      "description": "Three dark disks, each with a wedge cut out, sit at the corners of a triangle. The wedges face the center."
     },
     "item17": {
       "title": "Rubin’s vase",
@@ -157,7 +171,8 @@
       "setting": "Width",
       "action": "Invert colors",
       "result": "One contour belongs to both readings.",
-      "explanation": "Attention can switch between the central shape and the surrounding profiles."
+      "explanation": "Attention can switch between the central shape and the surrounding profiles.",
+      "description": "A pale shape stands in the center of a dark background. Its left and right edges mirror each other."
     },
     "item19": {
       "title": "Duck–rabbit",
@@ -165,7 +180,8 @@
       "setting": "Tilt",
       "action": "Toggle nose",
       "result": "The bill can also be two ears.",
-      "explanation": "Look to the left for a duck and to the right for a rabbit. The eye belongs to both."
+      "explanation": "Look to the left for a duck and to the right for a rabbit. The eye belongs to both.",
+      "description": "A cartoon animal head has one eye in the middle and two long rounded shapes pointing left."
     },
     "item20": {
       "title": "Penrose triangle",
@@ -173,7 +189,8 @@
       "setting": "Separation",
       "action": "Mirror",
       "result": "Each corner suggests a different overlap.",
-      "explanation": "Local junctions can suggest a solid loop that cannot be built from those rigid beams."
+      "explanation": "Local junctions can suggest a solid loop that cannot be built from those rigid beams.",
+      "description": "Three straight beams, each shaded in its own color, join at the corners to form a triangle."
     },
     "item21": {
       "title": "Color contrast",
@@ -181,7 +198,8 @@
       "setting": "Saturation",
       "action": "Swap surrounds",
       "result": "Both disks are neutral gray.",
-      "explanation": "A colored surround can shift the apparent hue of a neutral target."
+      "explanation": "A colored surround can shift the apparent hue of a neutral target.",
+      "description": "A disk sits in the middle of an orange field on the left, and another in the middle of a blue field on the right."
     },
     "item22": {
       "title": "Munker",
@@ -189,7 +207,8 @@
       "setting": "Stripe width",
       "action": "Swap foreground",
       "result": "All six disks share one color.",
-      "explanation": "Fine stripes can blend perceptually with the exposed parts of a disk."
+      "explanation": "Fine stripes can blend perceptually with the exposed parts of a disk.",
+      "description": "Six disks lie among thin pink and blue horizontal stripes. Pink stripes pass in front of some disks and blue stripes in front of the others."
     },
     "item23": {
       "title": "Watercolor",
@@ -197,7 +216,8 @@
       "setting": "Contour gap",
       "action": "Swap contours",
       "result": "The inside and outside are white.",
-      "explanation": "Adjacent contours of different brightness may suggest a wash of color. Open a gap to compare."
+      "explanation": "Adjacent contours of different brightness may suggest a wash of color. Open a gap to compare.",
+      "description": "A wavy closed outline on white has a dark violet line on the outside and a thin orange line just inside it."
     },
     "item24": {
       "title": "Neon spreading",
@@ -205,7 +225,8 @@
       "setting": "Radius",
       "action": "Change hue",
       "result": "Only the strokes are colored.",
-      "explanation": "Aligned strokes suggest a transparent surface. Hide the dark segments to inspect the gaps."
+      "explanation": "Aligned strokes suggest a transparent surface. Hide the dark segments to inspect the gaps.",
+      "description": "A regular pattern of dark crosses covers the picture. Inside a circle in the center, the strokes are blue."
     },
     "item25": {
       "title": "Gray strawberries",
@@ -213,7 +234,8 @@
       "setting": "Color cast",
       "action": "Change shape",
       "result": "The berry flesh contains only gray tones.",
-      "explanation": "Your estimate of the lighting and the familiar shape can affect the color you see."
+      "explanation": "Your estimate of the lighting and the familiar shape can affect the color you see.",
+      "description": "Three strawberries with leaves lie on a plate. The plate and the background are strongly tinted turquoise."
     },
     "item27": {
       "title": "Barber pole",
@@ -221,7 +243,8 @@
       "setting": "Opening shape",
       "action": "Step",
       "result": "The sheet moves to the right.",
-      "explanation": "Endpoints slide along the boundary. Remove the mask and track the dots on the sheet."
+      "explanation": "Endpoints slide along the boundary. Remove the mask and track the dots on the sheet.",
+      "description": "Diagonal stripes are seen through a tall, narrow window with rounded corners. Playback starts paused."
     },
     "item28": {
       "title": "Breathing square",
@@ -229,7 +252,8 @@
       "setting": "Rotation",
       "action": "Step",
       "result": "Side length stays at 236.",
-      "explanation": "The mask hides parts of the rotating square. The ruler stays attached to a single side."
+      "explanation": "The mask hides parts of the rotating square. The ruler stays attached to a single side.",
+      "description": "A cross-shaped mask covers the middle of a square, leaving only parts near its corners in view. Playback starts paused."
     },
     "item29": {
       "title": "Motion quartet",
@@ -237,7 +261,8 @@
       "setting": "Width",
       "action": "Step",
       "result": "Two pairings fit the same frames.",
-      "explanation": "Each frame has two dots. Changing their spacing can favor the shorter apparent path."
+      "explanation": "Each frame has two dots. Changing their spacing can favor the shorter apparent path.",
+      "description": "Two dots sit at opposite corners of an invisible rectangle. In the next frame they are at the other two corners. Playback starts paused."
     },
     "item30": {
       "title": "Peripheral drift",
@@ -245,7 +270,8 @@
       "setting": "Ring size",
       "action": "Reverse order",
       "result": "The image is stationary.",
-      "explanation": "Asymmetric light and dark sequences can suggest movement away from your gaze. Compare with the fixed guides."
+      "explanation": "Asymmetric light and dark sequences can suggest movement away from your gaze. Compare with the fixed guides.",
+      "description": "Six rings are divided into segments that repeat in the order black, dark gray, white and light gray, with a small cross in the center of the picture."
     },
     "item31": {
       "title": "Negative afterimage",
@@ -253,7 +279,8 @@
       "setting": "Hue",
       "action": "Change shape",
       "result": "The test field is neutral.",
-      "explanation": "A color may linger after exposure. Start only if comfortable. Stop at any time to see the test field."
+      "explanation": "A color may linger after exposure. Start only if comfortable. Stop at any time to see the test field.",
+      "description": "A brightly colored disk on a gray field has a small cross at its center. After the trial, only the gray field and the cross remain."
     },
     "item32": {
       "title": "Troxler fading",
@@ -261,7 +288,8 @@
       "setting": "Distance",
       "action": "Change tint",
       "result": "All six patches remain present.",
-      "explanation": "Stationary peripheral detail may fade. Look at a patch directly to see whether it returns."
+      "explanation": "Stationary peripheral detail may fade. Look at a patch directly to see whether it returns.",
+      "description": "Six soft, blurry violet patches surround a small cross on a gray field."
     },
     "item33": {
       "title": "Waterfall",
@@ -269,7 +297,8 @@
       "setting": "Speed",
       "action": "Reverse direction",
       "result": "The texture is now stationary.",
-      "explanation": "Exposure to motion can bias a later judgment in the opposite direction. Use the reference lines."
+      "explanation": "Exposure to motion can bias a later judgment in the opposite direction. Use the reference lines.",
+      "description": "A dense texture of short gray streaks fills the picture behind a small cross. During the trial the texture drifts downward."
     },
     "item34": {
       "title": "Tilt aftereffect",
@@ -277,7 +306,8 @@
       "setting": "Test angle",
       "action": "Reverse tilt",
       "result": "Test angle {{a}}°",
-      "explanation": "Compare a match before and after viewing a tilted grating. The red guide is vertical."
+      "explanation": "Compare a match before and after viewing a tilted grating. The orange guide is vertical.",
+      "description": "A round window shows parallel gray stripes behind a small cross. During the trial the stripes lean to the right."
     },
     "item35": {
       "title": "Numerosity",
@@ -285,7 +315,8 @@
       "setting": "Initial counts",
       "action": "Equalize ink",
       "result": "Each test group has 40 dots.",
-      "explanation": "Exposure to unequal counts may change a later comparison. Dot size and density also provide cues."
+      "explanation": "Exposure to unequal counts may change a later comparison. Dot size and density also provide cues.",
+      "description": "Two groups of dots sit left and right of a small cross. During the trial, the left group has far fewer dots than the right one."
     },
     "item36": {
       "title": "Shepard’s tables",
@@ -293,7 +324,8 @@
       "setting": "Rotation",
       "action": "Toggle legs",
       "result": "The two tops coincide.",
-      "explanation": "Legs suggest depth. The overlay uses only translation and rotation."
+      "explanation": "Legs suggest depth. The overlay uses only translation and rotation.",
+      "description": "Two tables with four-sided tops are drawn in perspective. The one on the left lies sideways and the one on the right has been turned."
     },
     "item37": {
       "title": "Ames room",
@@ -301,7 +333,8 @@
       "setting": "Viewpoint",
       "action": "Swap figures",
       "result": "The figures have equal physical heights.",
-      "explanation": "The back wall is slanted in plan view. The more distant figure projects to a smaller height."
+      "explanation": "The back wall is slanted in plan view. The more distant figure projects to a smaller height.",
+      "description": "Two people stand in the back corners of a room with a tiled floor. The one on the left looks much taller."
     },
     "item38": {
       "title": "Ames window",
@@ -309,7 +342,8 @@
       "setting": "Rotation",
       "action": "Change taper",
       "result": "Follow the marked end in the plan view.",
-      "explanation": "The taller edge may look nearer even as it moves away. Watch the overhead pointer."
+      "explanation": "The taller edge may look nearer even as it moves away. Watch the overhead pointer.",
+      "description": "A window frame is taller at one side than at the other. It turns about a vertical axis. Playback starts paused."
     },
     "item39": {
       "title": "Hollow mask",
@@ -317,7 +351,8 @@
       "setting": "Light direction",
       "action": "Invert relief",
       "result": "The profile shows the true depth.",
-      "explanation": "Familiar faces can look convex even when hollow. The side section shows which way the nose points."
+      "explanation": "Familiar faces can look convex even when hollow. The side section shows which way the nose points.",
+      "description": "A gray face, lit from one side, looks straight ahead."
     },
     "item40": {
       "title": "Reverspective",
@@ -325,7 +360,8 @@
       "setting": "Viewpoint",
       "action": "Flatten relief",
       "result": "The painted far walls sit on the caps.",
-      "explanation": "Perspective lines suggest depth opposite to the physical relief. Compare the plan with the flat picture."
+      "explanation": "Perspective lines suggest depth opposite to the physical relief. Compare the plan with the flat picture.",
+      "description": "Two pictures side by side show corridors that lead to a door, drawn with converging walls."
     }
   },
   "a11y": {
@@ -351,7 +387,14 @@
       "responses": {
         "resetAll": "Simulation reset to its initial state."
       },
-      "interactionHint": "Choose a control to change the image. Reveal the evidence to test your prediction."
+      "interactionHint": "Choose a control to change the image. Reveal the evidence to test your prediction.",
+      "playAreaPattern": "{{title}}. {{description}}",
+      "values": {
+        "percent": "{{value}} percent",
+        "degrees": "{{value}} degrees",
+        "units": "{{value}} units",
+        "grayLevels": "{{value}} gray levels"
+      }
     },
     "geometry": {
       "screenSummary": {

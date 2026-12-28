@@ -57,7 +57,7 @@ export const geometry: Record<number, Paint> = {
     const c = d.c;
     for (const s of [-1, 1]) {
       const offset = (v - 50) * 0.84;
-      d.at(330 + (show ? 0 : s * offset * (flip ? -1 : 1)), 470 + (show ? 0 : 60 * s), 0, () => {
+      d.at(330 + (show ? 0 : s * offset * (flip ? -1 : 1)), 470 + (show ? 0 : 68 * s), 0, () => {
         c.beginPath();
         c.arc(0, 0, 340, -2.27, -0.872);
         c.arc(0, 0, 260, -0.872, -2.27, true);

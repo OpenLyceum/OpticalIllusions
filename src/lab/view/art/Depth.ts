@@ -1,4 +1,4 @@
-import { accent, type Drawing, gray, ink, type Paint, type Point, paper, tau, teal } from "./Drawing.js";
+import { accent, type Drawing, ink, type Paint, type Point, paper, tau, teal } from "./Drawing.js";
 
 function faceHeight(x: number, y: number) {
   const hill = (u: number, w: number, a: number, b: number) => Math.exp(-(((x - u) / a) ** 2 + ((y - w) / b) ** 2));
@@ -24,12 +24,14 @@ function faceHeight(x: number, y: number) {
 }
 // Precompute gradients once. Light and depth direction can change independently.
 let relief: Float32Array | undefined;
+let maskCanvas: HTMLCanvasElement | undefined;
+const MASK_ROWS = 181;
 function mask(d: Drawing, v: number, flip: boolean, show: boolean) {
   const sign = flip ? 1 : -1;
   const stride = 145;
   if (!relief) {
-    relief = new Float32Array(stride * 181);
-    for (let j = 0; j < 181; j++) {
+    relief = new Float32Array(stride * MASK_ROWS);
+    for (let j = 0; j < MASK_ROWS; j++) {
       for (let i = 0; i < stride; i++) {
         relief[j * stride + i] = faceHeight((i - 72) / 72, (j - 90) / 90);
       }
@@ -40,6 +42,15 @@ function mask(d: Drawing, v: number, flip: boolean, show: boolean) {
     dx = Math.sin(a) * sign,
     dy = -Math.cos(a) * sign;
   const left = show ? 43 : 186;
+  // Shade into a small image and draw that once: thousands of separate rectangles cost more than a frame.
+  maskCanvas ??= document.createElement("canvas");
+  maskCanvas.width = stride;
+  maskCanvas.height = MASK_ROWS;
+  const target = maskCanvas.getContext("2d");
+  if (!target) {
+    return;
+  }
+  const image = target.createImageData(stride, MASK_ROWS);
   for (let j = 1; j < 180; j++) {
     for (let i = 1; i < 144; i++) {
       if (((i - 72) / 72) ** 2 + ((j - 90) / 90) ** 2 > 1) {
@@ -49,9 +60,12 @@ function mask(d: Drawing, v: number, flip: boolean, show: boolean) {
       const nx = (Number(heights[k - 1]) - Number(heights[k + 1])) * 36,
         ny = (Number(heights[k - stride]) - Number(heights[k + stride])) * 45;
       const intensity = 92 + 134 * Math.max(0, (nx * dx + ny * dy + 0.83) / Math.hypot(nx, ny, 1));
-      d.rect(left + 2 * i, 30 + 2 * j, 2.05, 2.05, gray(Math.floor(intensity)));
+      image.data.fill(Math.floor(intensity), 4 * k, 4 * k + 3);
+      image.data[4 * k + 3] = 255;
     }
   }
+  target.putImageData(image, 0, 0);
+  d.c.drawImage(maskCanvas, left, 30, 2 * stride, 2 * MASK_ROWS);
   if (show) {
     d.line(495, 30, 495, 390, ink, 2);
     for (let i = 0; i < 180; i++) {

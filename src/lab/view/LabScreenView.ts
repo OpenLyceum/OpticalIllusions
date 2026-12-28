@@ -31,7 +31,7 @@ class ActivityView extends Node {
       playingProperty: playing,
       explainingProperty: explaining,
     } = model;
-    const { controls } = StringManager.getInstance().getLabA11yStrings();
+    const { controls, values } = StringManager.getInstance().getLabA11yStrings();
     const title = new Text(strings.titleStringProperty, {
       font: new PhetFont({ size: 32, weight: "bold" }),
       fill: colors.accentColorProperty,
@@ -92,6 +92,16 @@ class ActivityView extends Node {
         listener,
       });
     }
+    // Every other setting is a position along its slider: its physical value would give the answer away.
+    const valuePatternProperty =
+      model.id === catalog[family][0]
+        ? {
+            geometry: values.unitsStringProperty,
+            light: values.grayLevelsStringProperty,
+            motion: values.degreesStringProperty,
+            depth: values.unitsStringProperty,
+          }[family]
+        : values.percentStringProperty;
     const slider = new HSlider(setting, setting.range, {
       trackSize: new Dimension2(204, 5),
       thumbSize: new Dimension2(22, 36),
@@ -100,6 +110,8 @@ class ActivityView extends Node {
       shiftKeyboardStep: 1,
       pageKeyboardStep: 10,
       accessibleName: strings.settingStringProperty,
+      pdomCreateAriaValueText: (value: number) => StringUtils.fillIn(valuePatternProperty.value, { value }),
+      pdomDependencies: [valuePatternProperty],
     });
     const settingLabel = new Text(strings.settingStringProperty, {
       font: new PhetFont(19),
@@ -122,7 +134,8 @@ class ActivityView extends Node {
       () => {
         if (model.timed) {
           model.stop();
-          model.testProperty.value = !revealed.value;
+          // Hiding the evidence again leaves the test field up: only Start or Preview shows the adapting image.
+          model.testProperty.value ||= !revealed.value;
         }
         revealed.value = !revealed.value;
         if (revealed.value) {

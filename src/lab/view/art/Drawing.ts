@@ -4,7 +4,7 @@ export const tau = 2 * Math.PI;
 export const gray = (v: number) => `rgb(${v},${v},${v})`;
 export type Context = CanvasRenderingContext2D;
 export type Point = [number, number];
-export type State = { v: number; show: boolean; flip: boolean; t: number; test: boolean };
+export type State = { v: number; show: boolean; flip: boolean; t: number; travel: number; test: boolean };
 export type Paint = (d: Drawing, s: State) => void;
 export class Drawing {
   public readonly c: Context;

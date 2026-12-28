@@ -106,4 +106,19 @@ describe("Complete collection", () => {
     }
     lab.dispose();
   });
+  it("leaves the waterfall where it stopped when the speed or direction changes", () => {
+    const lab = new LabModel("motion");
+    lab.select(lab.activities.findIndex((activity) => activity.id === 33));
+    const waterfall = lab.current;
+    waterfall.togglePlay();
+    for (let frame = 0; frame < 600; frame++) {
+      lab.step(1 / 60);
+    }
+    const stopped = waterfall.travelProperty.value;
+    expect(stopped).toBeCloseTo(8 * (18 + 0.6 * waterfall.settingProperty.value), 6);
+    waterfall.settingProperty.value = 90;
+    waterfall.reversedProperty.value = true;
+    expect(waterfall.travelProperty.value).toBe(stopped);
+    lab.dispose();
+  });
 });
